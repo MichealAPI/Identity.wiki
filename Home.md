@@ -158,11 +158,10 @@ Add Identity.jar to your project as a library and you're ready to go.
 ```java
     @Override
     public void onEnable() {
-        if(Bukkit.getPluginManager().getPlugin("Identity").isEnabled()) {
-            Identity identity = (Identity) Bukkit.getPluginManager().getPlugin("Identity");
-            Person person = identity.getAPI().getUserIdentity("Drago903");
-            System.out.println(
-                      "Name: " + person.getName()
+           Identity identity = (Identity) Bukkit.getPluginManager().getPlugin("Identity");
+           Person person = identity.getAPI().getUserIdentity("Drago903");
+           System.out.println(
+                    "Name: " + person.getName()
                     + " Gender: " + person.getGender()
                     + " Age: " + person.getAge());
         }
